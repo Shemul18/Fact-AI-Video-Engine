@@ -1,0 +1,25 @@
+{
+  "scenes": [
+    {
+      "title": "বাংলাদেশের আকাশ",
+      "duration": 6,
+      "narration": "বাংলাদেশের আকাশসীমা নিরাপদ রাখতে বিভিন্ন ধরনের নজরদারি ও প্রতিরক্ষা ব্যবস্থা গুরুত্বপূর্ণ ভূমিকা রাখে।",
+      "subtitle": "বাংলাদেশের আকাশসীমা নিরাপদ রাখতে নজরদারি গুরুত্বপূর্ণ।",
+      "video_prompt": "Vertical 9:16 cinematic 3D educational animation, a wide aerial view of Bangladesh at blue hour with clouds drifting over green river delta landscapes, subtle glowing cyan map outline as a clean abstract overlay, slow camera push-in, realistic terrain, deep navy and teal palette with restrained yellow accents, documentary explainer aesthetic, no text, no logos, no watermark, illustrative visualization."
+    },
+    {
+      "title": "রাডার কী করে",
+      "duration": 6,
+      "narration": "রাডার রেডিও তরঙ্গ ব্যবহার করে আশপাশের আকাশে থাকা বস্তুর অবস্থান শনাক্ত করতে সাহায্য করে।",
+      "subtitle": "রাডার রেডিও তরঙ্গ দিয়ে বস্তুর অবস্থান শনাক্ত করে।",
+      "video_prompt": "Vertical 9:16 original cinematic 3D educational animation inside a generic radar monitoring room, one operator seen from behind watching a large abstract circular radar display with soft green sweeping glow, non-operational fictional interface with no readable text, slow lateral camera move, realistic reflections, dark navy room, cyan and green lighting, no logos, no watermark, illustrative visualization."
+    },
+    {
+      "title": "সমন্বিত ব্যবস্থা",
+      "duration": 6,
+      "narration": "কার্যকর আকাশ প্রতিরক্ষায় নজরদারি, যোগাযোগ, প্রশিক্ষণ এবং বিভিন্ন ব্যবস্থার সমন্বয় প্রয়োজন।",
+      "subtitle": "নজরদারি, যোগাযোগ ও প্রশিক্ষণের সমন্বয় জরুরি।",
+      "video_prompt": "Vertical 9:16 cinematic 3D educational animation showing a generic command-and-control team collaborating around a large digital map in a modern briefing room, abstract non-operational graphics, slow camera dolly forward, professional documentary mood, deep blue and teal lighting, clean composition, no weapons firing, no real facility details, no logos, no watermark, illustrative visualization."
+    }
+  ]
+}
