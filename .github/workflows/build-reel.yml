@@ -1,0 +1,61 @@
+
+name: Build Bengali Reel
+
+on:
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: "Video topic"
+        required: true
+        type: string
+      dry_run:
+        description: "Test without paid AI video generation"
+        required: true
+        default: true
+        type: boolean
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install FFmpeg and Bengali fonts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-noto-core
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run dry-run preview
+        if: ${{ inputs.dry_run }}
+        env:
+          OUTPUT_DIR: output
+        run: python main.py --topic "${{ inputs.topic }}" --scenes examples/sample_scenes.json --dry-run
+
+      - name: Generate AI video and render
+        if: ${{ !inputs.dry_run }}
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_MODEL: Wan-AI/Wan2.2-TI2V-5B
+          OUTPUT_DIR: output
+        run: python main.py --topic "${{ inputs.topic }}" --scenes examples/sample_scenes.json
+
+      - name: Upload MP4 and production files
+        uses: actions/upload-artifact@v4
+        with:
+          name: fact-reel-output
+          path: output/
+          if-no-files-found: error
+          retention-days: 7
